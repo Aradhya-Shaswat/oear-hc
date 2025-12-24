@@ -1,0 +1,3 @@
+html,body{height:100%;margin:0;background:#000;font-family:monospace}
+#game{display:block;width:100vw;height:100vh}
+.overlay{position:absolute;left:0;right:0;top:0;color:#0ff;pointer-events:none}
